@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon.jobs:Helps us build Earth's most costumer-company.
+        amazon.jobs
+    </title>
+    <link rel="icon" href="https://tse3.mm.bing.net/th/id/OIP.65CVOl8UI7aC1McWJesL-wHaHa?pid=Api&P=0&h=180">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<style>
+    *{
+        padding:0;
+        margin:0;
+        box-sizing: border-box;
+    }
+    .navigation{
+        height: 10vh;
+        background-color: #1d2834;
+        color:white;
+        display: flex;
+        /* position: relative; */
+        align-items: center;
+        
+    }
+    body{
+        font-family: "Amazon Ember", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 1rem;
+        width:100%;
+        background-color: #EAEDF2;
+        line-height: 1.2;
+    }
+    #job-icon{
+        height:60px;
+        width:150px;
+    }
+    .job-div{
+        height:px;
+    } 
+    .ham-1{
+        font-size: 2.5rem;
+    }
+    .nav-start{
+        display:flex;
+        gap:3px;
+        justify-content:flex-start;
+        align-items: center;
+        height: 8vh;
+    }
+     .nav-end{
+        display:flex;
+        justify-content:flex-end;
+        align-items: center;
+        height: 8vh;
+        width: 100%;
+       
+    }
+    .content-after-nav{
+        height: 15vh;
+        background-color: #F9F5D5;
+        font-size: 1rem;
+        display:inline-block;
+        width: 100%;
+    }
+    .para-div{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 7vh;
+        margin-top: 5px;
+        font-size: 1.12rem;
+    }
+    .para-div-a{
+            color: #0073A8;
+            text-decoration: none;
+    }
+    .para-div-a:hover{
+        text-decoration: underline;
+        color:#0073A8 ;
+    }
+    .div-after-content{
+        background-color: #232F3E;
+        height:80vh;
+        color: white;
+        display:block;
+        width: 100%;
+        margin-bottom: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+   
+     .fields{
+        height:50px;
+        position: relative;
+        display: flex;
+        margin-left: 210px;
+        align-items: center;
+        gap:15px;
+        margin-bottom: 25vh;
+     }
+     .fields input,button{
+        color: grey;
+        border-radius: 3px;
+        font-size: 1rem;
+    
+     }
+     .field-input-1{
+        height: 45px;
+        width: 650px;
+        padding:0px 15px;
+
+     }   
+     .field-input-2{
+        height: 45px;
+        width: 350px;
+        position:relative ;
+        padding: 0px 40px;
+     }
+     .bi-geo-alt-fill{
+        position:absolute;
+        top:15px;
+        left:15px;
+        color: grey;
+        font-size: 1.3rem;
+        
+     }
+     .loc-relative-div{
+        position: relative;
+     }
+     .field-button{
+        height: 45px;
+        width: 60px;
+        background-color: #FF9900;
+     }
+     .field:hover{
+        outline: 2px  solid coral;
+     }
+      .bi-search{
+        font-size: 1.5rem;
+        color: black;
+        font-weight: 700;
+     }
+     .field-img-btn{
+        padding:12px 16px;
+        color: white;
+        background-color:rgb(247, 99, 45);
+        position: absolute;
+       bottom:60px;
+       right:300px;
+       font-size: 1.5rem;
+       border: 4px solid white;
+     }
+      .banner-img-div{
+        position: relative;
+        display: flex;
+        justify-content: center;
+    }
+     .banner-img{
+        height:200px;
+        width:1100px;
+        position: relative;
+     }
+     .field-img-btn:hover{
+        background-color: white;
+        color: black;
+     }
+     .div-before-flex{
+        display: flex;
+        align-items: center;
+        justify-self: center;
+        width: 100%;
+        position: relative;
+        height: auto;
+     }
+     .field-header{
+       display: flex;
+       padding-top: 60px;
+       margin-left: 210px;
+       
+     }
+     .div-before-explore-opportunities{
+        background-color: #EAEDF2;
+        height: 330px;
+        display: flex;
+        align-items: center;
+        padding:25px 0px;
+        justify-content: center;
+        
+     }
+     .block{
+        height: 250px;
+        width: 370px;
+        gap:5px;
+        background-color: white;
+        display:inline-block;
+        text-align: center;
+        padding:25px 30px;
+        margin-right: 5px;
+     }
+     .block-btn {
+        color: #111111;
+        font-size: 15px;
+        background-color: white;
+        border:1px solid black;
+        height:45px;
+        width:300px;
+        margin-top: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+     }
+    .block-btn{
+        text-decoration: none;
+        color:black;
+    }
+    .block-btn:hover{
+        background-color: #35485f;
+        color: #FFFFFF;
+     }
+    
+    /* --neutral: #232F3E;
+    } */
+     .block h2{
+        font-weight: 500;
+        font-size: 1.5rem;
+        letter-spacing: 0.4px;
+        color: #111111;
+        padding: 10px;
+    
+     }
+     .btn{
+        color:black;
+        height: 40px;
+        width: 80%;
+        border: 1px solid black;
+     }
+     .div-explore-opportunities{
+        background-color: white;
+        height: 600px;
+        display:block;
+        position: relative;
+     }
+     /* .ex-card{
+      height: 200px;
+      width:280px;
+      border:solid;
+     } */
+     .outer-div-explore-cards{
+      display: flex;
+      height: 550px;
+      align-items: center;
+      justify-content: center;
+      gap:20px;
+     }
+     .explore-cards{
+      height: 460px;
+      width:350px;
+      border:1px solid lightgray;
+      position: relative;
+
+     }
+     .explore-cards img{
+      width:100%;
+     }
+     .explore-cards-body {
+        margin-top:25px;
+        padding:0px 20px;
+     }
+     .explore-cards-body h2{
+       font-size: 1.5rem;
+       font-weight: 525;
+       margin-bottom: 25px;
+     }
+     .explore-cards-body p{
+         margin-bottom: 50px;
+         font-size: 1rem;
+     }
+      .explore-cards-body a{
+         text-decoration: none;
+         color: #0073A8;
+         position:absolute;
+         bottom:30px;
+         left:20px;
+      }
+      .explore-cards-body a:hover{
+         text-decoration: underline;
+         color: #0073A8;
+      }
+      .div-explore-opportunities .p1{
+         font-size:2rem;
+         /* font-weight: 0px; */
+         text-align: center;
+        padding:15px 0px 0px 0px;
+        color: rgb(60, 59, 59);
+         
+      }
+      .explore-cards:hover{
+       scale(1.1);
+      }
+      .wrap-exp{
+         height: 340px;
+         width:100%;
+         display: flex;
+         gap:50px;
+         background-color:#EAEDF2 ;
+         justify-content: space-between;
+         align-items: center;
+         padding:20px 120px;
+         margin-top: 45px;
+      }
+      .color{
+         height: 350px;
+         border: solid;
+          background-color: #005276;
+         color:white;
+         position: relative;
+      }
+      .color-btn{
+         height: 50px;
+         width:250px;
+         background-color: transparent;
+         border: 1px solid white;
+         color:white;
+         position: absolute;
+         bottom:30px;
+         left:180px;
+      }
+      .color-btn:hover{
+         color: #005276;
+         background-color: white;
+      }
+      .color h1{
+         font-size: 3.3rem;
+         font-weight: 300;
+         padding-left: 170px;
+         margin-top: 60px;
+        
+      }
+      .color p{
+         padding:20px 750px 30px 180px;
+          line-height: 1.4;
+      }
+     .exp-img{
+      height: 300px;
+      width: 300px;
+      border-radius: 50%; 
+     }
+     .exp-content{
+      display: block;
+       margin-top: 30px;
+      padding-right: 20px;
+       letter-spacing: 0.25px;
+       height:300px;
+       width:100%;  
+     }
+     .exp-content h2{
+      font-size: 2.5rem;
+      font-weight: 500;
+     }
+     .exp-content p{
+      margin-bottom: 10px;
+     }
+     .exp-content article{
+      line-height: 1.4;
+      animation: move 2s;
+     }
+     .exp-btn{
+      border: 1px solid black;
+      background-color: white;
+      height: 40px;
+      width: 100px;
+      color:black;
+      margin-top: 20px;
+     }
+     .exp-img-div{
+      height: 300px;
+     }
+     .exp-btn:hover{
+      background-color: #063063;
+      color:white;
+      border: 2px solid rgb(220, 53, 20);
+     }
+    .footer{
+      height: 350px;
+      
+    }
+    .icons-div img{
+         height: 40px;
+         width: 40px;
+         border-radius: 5px;
+    }
+    .icons-div h3{
+      color: #FF9900;
+    }
+    .icons-div{
+      height: 100px;
+      display: flex;
+      align-items: center;
+      gap:18px;
+      padding: 0px 170px;
+      background-color: #232f3e;
+    }
+    .list-div{
+      display:flex;
+      height: 200px;
+      background-color:#232f3e ;
+      color: #FF9900;
+      gap: 50px;  
+    }
+    .lists{
+      list-style: none;
+      margin-left: 170px;
+    }
+    .lists a{
+      color:white;
+      text-decoration: none;
+      font-size: 1.1rem;
+      line-height: 1.4;
+    }
+    .lists a:hover{
+      text-decoration: underline;
+      color:white;
+    }
+    ul li:first-child{
+      padding-bottom: 15px;
+      font-size: 1.3rem;
+    }
+    .footer-btn{
+      height: 50px;
+      width: 200px;
+      background-color: transparent;
+      border: 1px solid white;
+    }
+    .footer-btn:hover{
+      background-color: white;
+      color: #005276;
+    }
+    .footer-btn  i{
+      font-size: 1.5rem;
+      padding-right: 5px;
+      color: white;
+    }
+    .footer-btn  i:hover{
+      color: #005276;
+   }
+   .last-div{
+      background-color: #1e2835;
+      height: 50px;
+      color:white;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding-left: 100px;
+   }
+   .span-1{
+      height: 20px;
+      width: 500px;
+      
+   }
+   .last-div .span-2{
+      height: 20px;
+      width:200px;
+   }
+   .last-div a{
+      color:white;
+   }
+     /* .ex-card{
+      display: flex;
+      height: 500px;
+      margin-top:60px;
+     }
+     .ex-card img{
+       width:100%;
+       height: 50px;
+     } */
+     /* .block p{
+        text-align: center;
+     }*/
+</style> 
+<body>
+    <div class="navigation">
+      <div class="nav-start">
+         <i class="bi bi-list ham-1"></i>
+      <div class="job-div"> <img id="job-icon"src="https://tse1.mm.bing.net/th/id/OIP.iXvY5pt3h4If_iBZSrJy_QHaEK?pid=Api&P=0&h=180" alt=""></div>
+      </div>
+      <div class="nav-end">
+         <p>My career <select name="" id="">
+            <option value="my application">My applications</option>
+            <option value="my profile">My profile</option>
+            <option value="Account security">Account Security</option>
+            <option value="settings">Settings</option>
+            <option value="sign out">Sign out</option>
+         </select></p>
+      </div>
+    </div>
+    <div class="content-after-nav">
+      <div class="para-div">
+          <p>Amazon never asks for fees or deposits in any form during recruitment process. Please click <a  class="para-div-a"href="">here</a> to learn more and safeguard yourself from potential frauds</p>
+      </div>
+       <div class="para-div">
+         <p><a  class="para-div-a"href="">Create or update </a>your profile to speed up your application and get matched with jobs that fit you best.</p>
+       </div>
+    </div>
+   
+        <div class=" div-after-content">
+        <div class="field-header">
+            <h1>Find jobs by titles or keywords</h1>
+        </div>
+        <div class="fields">
+            <input class="field-input-1 field" type="text" placeholder="Search for the jobs by title or keyword">
+           <div class="loc-relative-div">
+             <input  class="field-input-2 field" type="text" placeholder="Location">
+                 <i class="bi bi-geo-alt-fill"></i>
+           </div>
+                  <button class="field-button field"><i class="bi bi-search"></i></button>
+        </div>
+       <div class="banner-img-div">
+        <img class="banner-img" src="https://static.amazon.jobs/campaign_banners/12/image_lgs/amazon.jobs_Homepage_Banner_-_AI_-_Variation_01_-_.jobs-Homepage-Banner_Desktop_2220x272.jpg?1758909636" alt="Impact the future of AI, today. Explore science and ML roles.">
+        <button class="field-img-btn">Explore roles </button>
+       </div>
+    </div>
+   <div class="div-before-explore-opportunities">
+     <div class="block block-1"> 
+        <h2>Student opportunities</h2>
+        <p>Learn about, search for, and apply to internships and full-time opportunities for students.</p>
+        <a href="" class="block-btn">View open jobs</a>
+     </div>
+      <div class="block block-2"> 
+            <h2>Hourly jobs</h2>
+            <p>Search open jobs and learn about opportunities at Amazon warehouses and stores.</p>
+             <a href="" class="block-btn">View open jobs</a>
+        </div>
+       <div class="block block-3"> 
+        <h2>Software development</h2>
+        <p>Explore job opportunities and learn what it's like to be a software engineer at Amazon.</p>
+           <a href="" class="block-btn bt-3">View open jobs</a>
+       </div>
+   </div>
+   <div class="div-explore-opportunities">
+      <p class="p1">Explore opportunities</p>
+      <div class="outer-div-explore-cards">
+       <div class="explore-card-1 explore-cards">
+            <img class="card-img-top rounded-top top-image d-sm-none d-lg-block" src="https://static.amazon.jobs/global_images/36/images/Teams_3_copy.jpg?1540850190" role="presentation" aria-hidden="true" alt="">
+
+          <div class="explore-cards-body">
+              <h2>Teams</h2>
+            <p>Get to know Amazon teams.</p>
+            <a href="" >See all teams</a>
+          </div>
+       </div>
+      <div class="explore-card-2 explore-cards">
+         <img class="card-img-top rounded-top top-image d-sm-none d-lg-block" src="https://static.amazon.jobs/global_images/34/images/job-categories-900x600.jpg?1647704396" role="presentation" aria-hidden="true" alt="">
+         <div class="explore-cards-body">
+            <h2>Job Categories</h2>
+            <p> Want to be an Amazanion?Find the right job for you.</p>
+            <a href="">See all job categories</a>
+         </div>
+
+
+      </div>
+      <div class="explore-card-3 explore-cards">
+         <img class="card-img-top rounded-top top-image d-sm-none d-lg-block" src="https://static.amazon.jobs/global_images/32/images/Location_copy.jpg?1540849565" role="presentation" aria-hidden="true" alt="">
+         <div class="explore-cards-body">
+            <h2>Locations</h2>
+            <p>View Amazon's office locations across the globe.</p>
+            <a href="">See all locations</a>
+         </div>
+      </div>
+   </div>
+   </div>
+   
+   <div class="wrap-exp">
+          <div class="exp-img-div">
+             <img  class="exp-img" alt="employee profile image of Rohit is making an impact, at work and in his community" aria-hidden="true" class="rounded-circle img-fluid" src="https://static.amazon.jobs/employee_profiles/1007/images/resize_543x543.jpg?1760382744">
+        </div>
+         <span class="exp-content">
+               <h2>Rohit is making an impact, at work and in his community</h2>
+               <p>Senior Associate | Worldwide Amazon Stores | Pune, India</p>
+               <article>
+             Living with an orthopedic disability has unique challenges, but I choose to face them with determination and creativity instead of seeing them as limits. At Amazon, I work in compliance to help build safer, more inclusive systems that benefit everyone. Outside of work, I volunteer with an NGO that helps women with disabilities earn a living through handicrafts. I know I may not change the whole world, but even a small effort can mean everything to someone.</article>
+             <button class="exp-btn">Read more</button>
+         <span>  
+   </div>
+   <div class="color">
+      <h1>Come build the future with us</h1>
+      <p>Our mission is to be Earth's most customer-centric company. This is what unites Amazonians across teams and geographies as we are all striving to delight our customers and make their lives easier, one innovative product, service, and idea at a time.</p>
+       <button class="color-btn">Learn about working at Amazon</button>
+   </div>
+   <div class="footer"> 
+      <div class="icons-div">
+             <h3>JOIN US ON</h3>
+            <img src="https://tse1.mm.bing.net/th/id/OIP.K61w8tCEKaKN--vUwjeSSwHaHa?pid=Api&P=0&h=180" alt="">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.swXHmi-YFmSKgk2ZnEiZ2wHaHa?pid=Api&P=0&h=180" alt="">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.m6MsvQpAYKq7YAjrv8EoZQHaHa?pid=Api&P=0&h=180" alt="">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.p5KeAlokl0n9Pl8C4FTSlAHaHa?pid=Api&P=0&h=180" alt="">
+         
+         
+      </div>
+     
+      <div class="list-div">
+
+        <ul class="lists">
+            <li>Find Careers</li>
+            <li><a href="">Job categories</a></li>
+            <li><a href="">Teams</a></li>
+            <li><a href="">Locations</a></li>
+            <li><a href="">Military hiring</a></li>
+            <li><a href="">Hourly jobs</a></li>
+         </ul>
+          <ul class="lists">
+            <li>Working At Amazon</li>
+            <li><a href="">Culture</a></li>
+            <li><a href="">Benefits</a></li>
+            <li><a href="">Amazon Newsletter</a></li>
+            <li><a href="">Inclusive experiences</a></li>
+            <li><a href="">Leadership Principles</a></li>
+         </ul>
+          <ul class="lists">
+            <li>Help</li>
+            <li><a href="">FAQ</a></li>
+            <li><a href="">How we hire</a></li>
+            <li><a href="">Application status</a></li>
+            <li><a href="">Accommodations</a></li>
+            <li><a href="">Legal disclosures and notices</a></li>
+         </ul>
+         <button class="footer-btn"><i class="bi bi-globe"></i><select name="" id="">
+            <option value="english">English</option>
+             <option value="russian">Russian</option>
+              <option value="french">French</option>
+               <option value="arabic">Arabic</option>
+         </select>
+         </button>
+      </div>
+      <div class="last-div">
+         <span class="span-1">Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.</span>
+         <a href="">Privacy and Data</a>
+         <a href="">Impressum</a>
+         <span class="span-2">© 1996-2025, Amazon.com, Inc. or its affiliates</span>
+      </div>
+   </div>
+</body>
+</html>
